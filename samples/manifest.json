@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Priya Sharma",
+    "headline": "Data Analyst | Final-year BCA Student",
+    "role": "Data Analyst",
+    "pdf": "priya_sharma_data_analyst.pdf"
+  },
+  {
+    "name": "Arjun Mehta",
+    "headline": "Frontend Developer | BCA Student",
+    "role": "Frontend Developer",
+    "pdf": "arjun_mehta_frontend_developer.pdf",
+    "docx": "arjun_mehta_frontend_developer.docx"
+  },
+  {
+    "name": "Meera Iyer",
+    "headline": "Cybersecurity Analyst | BCA Graduate",
+    "role": "Cybersecurity Analyst",
+    "docx": "meera_iyer_cybersecurity_analyst.docx"
+  }
+]

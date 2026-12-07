@@ -1,0 +1,814 @@
+{
+  "version": "1.0.0",
+  "description": "Curated role profiles for the SkillScope AI prototype. Weights: 3 = core, 2 = important, 1 = supporting.",
+  "roles": [
+    {
+      "id": "data-analyst",
+      "title": "Data Analyst",
+      "summary": "Turns raw data into clear business insights using SQL, spreadsheets, dashboards, and statistical reasoning.",
+      "requirements": [
+        {
+          "skill": "SQL",
+          "weight": 3
+        },
+        {
+          "skill": "Excel",
+          "weight": 3
+        },
+        {
+          "skill": "Data Visualization",
+          "weight": 3
+        },
+        {
+          "skill": "Python",
+          "weight": 2
+        },
+        {
+          "skill": "Statistics",
+          "weight": 2
+        },
+        {
+          "skill": "Power BI",
+          "weight": 2
+        },
+        {
+          "skill": "Reporting",
+          "weight": 2
+        },
+        {
+          "skill": "Dashboarding",
+          "weight": 2
+        },
+        {
+          "skill": "Tableau",
+          "weight": 1
+        },
+        {
+          "skill": "Data Warehousing",
+          "weight": 1
+        },
+        {
+          "skill": "ETL",
+          "weight": 1
+        },
+        {
+          "skill": "Data Storytelling",
+          "weight": 1
+        },
+        {
+          "skill": "Communication",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Strengthen SQL: joins, grouping, subqueries, window functions, and query practice.",
+        "Practice Excel cleaning, formulas, pivot tables, and reporting.",
+        "Use Python with Pandas and NumPy for data cleaning and analysis.",
+        "Study descriptive statistics and communicate findings with charts.",
+        "Build a Power BI or Tableau dashboard from a public dataset."
+      ]
+    },
+    {
+      "id": "ml-engineer",
+      "title": "Machine Learning Engineer",
+      "summary": "Builds, evaluates, and deploys machine learning models and data pipelines that work reliably in production.",
+      "requirements": [
+        {
+          "skill": "Python",
+          "weight": 3
+        },
+        {
+          "skill": "Machine Learning",
+          "weight": 3
+        },
+        {
+          "skill": "Deep Learning",
+          "weight": 2
+        },
+        {
+          "skill": "scikit-learn",
+          "weight": 2
+        },
+        {
+          "skill": "TensorFlow",
+          "weight": 2
+        },
+        {
+          "skill": "PyTorch",
+          "weight": 2
+        },
+        {
+          "skill": "Pandas",
+          "weight": 2
+        },
+        {
+          "skill": "NumPy",
+          "weight": 2
+        },
+        {
+          "skill": "Feature Engineering",
+          "weight": 2
+        },
+        {
+          "skill": "Model Evaluation",
+          "weight": 2
+        },
+        {
+          "skill": "SQL",
+          "weight": 1
+        },
+        {
+          "skill": "Docker",
+          "weight": 1
+        },
+        {
+          "skill": "MLOps",
+          "weight": 1
+        },
+        {
+          "skill": "Git",
+          "weight": 1
+        },
+        {
+          "skill": "Statistics",
+          "weight": 1
+        },
+        {
+          "skill": "Large Language Models",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Build strong Python, NumPy, Pandas, and SQL foundations.",
+        "Revise probability, statistics, and linear algebra for machine learning.",
+        "Practice preprocessing, feature engineering, and model validation.",
+        "Implement supervised and unsupervised models with scikit-learn.",
+        "Learn model deployment, Docker, experiment tracking, and MLOps basics."
+      ]
+    },
+    {
+      "id": "data-scientist",
+      "title": "Data Scientist",
+      "summary": "Combines statistics, programming, and domain knowledge to investigate data and build predictive models.",
+      "requirements": [
+        {
+          "skill": "Python",
+          "weight": 3
+        },
+        {
+          "skill": "Statistics",
+          "weight": 3
+        },
+        {
+          "skill": "Machine Learning",
+          "weight": 3
+        },
+        {
+          "skill": "Pandas",
+          "weight": 3
+        },
+        {
+          "skill": "NumPy",
+          "weight": 2
+        },
+        {
+          "skill": "SQL",
+          "weight": 2
+        },
+        {
+          "skill": "Data Visualization",
+          "weight": 2
+        },
+        {
+          "skill": "Feature Engineering",
+          "weight": 2
+        },
+        {
+          "skill": "Model Evaluation",
+          "weight": 2
+        },
+        {
+          "skill": "A/B Testing",
+          "weight": 1
+        },
+        {
+          "skill": "Jupyter Notebook",
+          "weight": 1
+        },
+        {
+          "skill": "Communication",
+          "weight": 1
+        },
+        {
+          "skill": "Deep Learning",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Practice Python, SQL, Pandas, NumPy, and exploratory data analysis.",
+        "Strengthen probability, statistics, hypothesis testing, and linear algebra.",
+        "Create clear visualisations and explain insights from datasets.",
+        "Build and evaluate machine-learning models with cross-validation.",
+        "Complete an end-to-end project with a written analysis and reproducible notebook."
+      ]
+    },
+    {
+      "id": "frontend-developer",
+      "title": "Frontend Developer",
+      "summary": "Creates accessible, responsive interfaces with modern JavaScript frameworks and careful attention to user experience.",
+      "requirements": [
+        {
+          "skill": "JavaScript",
+          "weight": 3
+        },
+        {
+          "skill": "HTML",
+          "weight": 3
+        },
+        {
+          "skill": "CSS",
+          "weight": 3
+        },
+        {
+          "skill": "React",
+          "weight": 3
+        },
+        {
+          "skill": "TypeScript",
+          "weight": 2
+        },
+        {
+          "skill": "Git",
+          "weight": 2
+        },
+        {
+          "skill": "REST APIs",
+          "weight": 2
+        },
+        {
+          "skill": "Responsive Design",
+          "weight": 2
+        },
+        {
+          "skill": "Tailwind CSS",
+          "weight": 1
+        },
+        {
+          "skill": "Redux",
+          "weight": 1
+        },
+        {
+          "skill": "Web Accessibility",
+          "weight": 1
+        },
+        {
+          "skill": "UI/UX",
+          "weight": 1
+        },
+        {
+          "skill": "Figma",
+          "weight": 1
+        },
+        {
+          "skill": "Unit Testing",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Master semantic HTML, modern CSS, responsive layouts, and accessibility.",
+        "Practice JavaScript fundamentals, asynchronous code, and browser APIs.",
+        "Build reusable React components and use hooks and routing.",
+        "Learn TypeScript, state management, and REST API integration.",
+        "Create and deploy a responsive portfolio project with tests."
+      ]
+    },
+    {
+      "id": "backend-developer",
+      "title": "Backend Developer",
+      "summary": "Designs APIs, data models, and server-side services that are secure, testable, and easy to operate.",
+      "requirements": [
+        {
+          "skill": "SQL",
+          "weight": 3
+        },
+        {
+          "skill": "REST APIs",
+          "weight": 3
+        },
+        {
+          "skill": "Python",
+          "weight": 2
+        },
+        {
+          "skill": "Java",
+          "weight": 2
+        },
+        {
+          "skill": "Node.js",
+          "weight": 2
+        },
+        {
+          "skill": "PostgreSQL",
+          "weight": 2
+        },
+        {
+          "skill": "Docker",
+          "weight": 2
+        },
+        {
+          "skill": "Git",
+          "weight": 2
+        },
+        {
+          "skill": "Microservices",
+          "weight": 2
+        },
+        {
+          "skill": "System Design",
+          "weight": 2
+        },
+        {
+          "skill": "Unit Testing",
+          "weight": 1
+        },
+        {
+          "skill": "Redis",
+          "weight": 1
+        },
+        {
+          "skill": "AWS",
+          "weight": 1
+        },
+        {
+          "skill": "CI/CD",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Strengthen Python or Java fundamentals and object-oriented programming.",
+        "Practice SQL, relational database design, indexes, and transactions.",
+        "Build REST APIs with validation, authentication, and error handling.",
+        "Add unit tests, logging, API documentation, and Git workflows.",
+        "Learn Docker and deploy a small backend service."
+      ]
+    },
+    {
+      "id": "full-stack-developer",
+      "title": "Full Stack Developer",
+      "summary": "Builds complete web products by connecting frontend interfaces with backend APIs and databases.",
+      "requirements": [
+        {
+          "skill": "JavaScript",
+          "weight": 3
+        },
+        {
+          "skill": "React",
+          "weight": 2
+        },
+        {
+          "skill": "Node.js",
+          "weight": 2
+        },
+        {
+          "skill": "HTML",
+          "weight": 2
+        },
+        {
+          "skill": "CSS",
+          "weight": 2
+        },
+        {
+          "skill": "SQL",
+          "weight": 2
+        },
+        {
+          "skill": "REST APIs",
+          "weight": 2
+        },
+        {
+          "skill": "Git",
+          "weight": 2
+        },
+        {
+          "skill": "TypeScript",
+          "weight": 1
+        },
+        {
+          "skill": "MongoDB",
+          "weight": 1
+        },
+        {
+          "skill": "Docker",
+          "weight": 1
+        },
+        {
+          "skill": "AWS",
+          "weight": 1
+        },
+        {
+          "skill": "System Design",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Build responsive interfaces with HTML, CSS, JavaScript, and React.",
+        "Learn backend development with Node.js/Express or Python frameworks.",
+        "Design database schemas and work with SQL and MongoDB.",
+        "Connect frontend and backend through secure REST APIs.",
+        "Deploy a full-stack project with authentication, testing, and documentation."
+      ]
+    },
+    {
+      "id": "devops-engineer",
+      "title": "DevOps Engineer",
+      "summary": "Automates delivery pipelines and runs reliable infrastructure using containers, cloud platforms, and observability.",
+      "requirements": [
+        {
+          "skill": "Linux",
+          "weight": 3
+        },
+        {
+          "skill": "Docker",
+          "weight": 3
+        },
+        {
+          "skill": "Kubernetes",
+          "weight": 3
+        },
+        {
+          "skill": "CI/CD",
+          "weight": 3
+        },
+        {
+          "skill": "AWS",
+          "weight": 2
+        },
+        {
+          "skill": "Terraform",
+          "weight": 2
+        },
+        {
+          "skill": "Git",
+          "weight": 2
+        },
+        {
+          "skill": "GitHub Actions",
+          "weight": 2
+        },
+        {
+          "skill": "Bash",
+          "weight": 2
+        },
+        {
+          "skill": "Jenkins",
+          "weight": 1
+        },
+        {
+          "skill": "Prometheus",
+          "weight": 1
+        },
+        {
+          "skill": "Grafana",
+          "weight": 1
+        },
+        {
+          "skill": "Ansible",
+          "weight": 1
+        },
+        {
+          "skill": "Python",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Practice Linux administration, shell scripting, and networking basics.",
+        "Use Git and build automated CI/CD workflows.",
+        "Containerise applications with Docker and learn Kubernetes fundamentals.",
+        "Practice cloud deployment, infrastructure as code, and configuration management.",
+        "Add monitoring, logging, and secure release practices to a project."
+      ]
+    },
+    {
+      "id": "cloud-engineer",
+      "title": "Cloud Engineer",
+      "summary": "Designs and operates secure cloud infrastructure across AWS, Azure, and GCP with automation and cost awareness.",
+      "requirements": [
+        {
+          "skill": "AWS",
+          "weight": 3
+        },
+        {
+          "skill": "Azure",
+          "weight": 2
+        },
+        {
+          "skill": "GCP",
+          "weight": 2
+        },
+        {
+          "skill": "Linux",
+          "weight": 2
+        },
+        {
+          "skill": "Networking",
+          "weight": 2
+        },
+        {
+          "skill": "Docker",
+          "weight": 2
+        },
+        {
+          "skill": "Kubernetes",
+          "weight": 2
+        },
+        {
+          "skill": "Terraform",
+          "weight": 2
+        },
+        {
+          "skill": "Identity and Access Management",
+          "weight": 2
+        },
+        {
+          "skill": "Python",
+          "weight": 1
+        },
+        {
+          "skill": "Bash",
+          "weight": 1
+        },
+        {
+          "skill": "CI/CD",
+          "weight": 1
+        },
+        {
+          "skill": "Serverless",
+          "weight": 1
+        },
+        {
+          "skill": "CloudFormation",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Learn cloud fundamentals: compute, storage, networking, and IAM.",
+        "Practice one cloud platform through guided labs and small deployments.",
+        "Learn Linux, networking, DNS, security groups, and access management.",
+        "Automate infrastructure with Terraform or CloudFormation.",
+        "Deploy a monitored, secure application and document its architecture."
+      ]
+    },
+    {
+      "id": "cybersecurity-analyst",
+      "title": "Cybersecurity Analyst",
+      "summary": "Monitors threats, investigates incidents, and reduces organizational risk through defensive security practices.",
+      "requirements": [
+        {
+          "skill": "Cybersecurity",
+          "weight": 3
+        },
+        {
+          "skill": "Network Security",
+          "weight": 3
+        },
+        {
+          "skill": "SIEM",
+          "weight": 2
+        },
+        {
+          "skill": "Incident Response",
+          "weight": 2
+        },
+        {
+          "skill": "Vulnerability Assessment",
+          "weight": 2
+        },
+        {
+          "skill": "Penetration Testing",
+          "weight": 2
+        },
+        {
+          "skill": "Linux",
+          "weight": 2
+        },
+        {
+          "skill": "OWASP",
+          "weight": 1
+        },
+        {
+          "skill": "Cryptography",
+          "weight": 1
+        },
+        {
+          "skill": "Risk Assessment",
+          "weight": 1
+        },
+        {
+          "skill": "Firewalls",
+          "weight": 1
+        },
+        {
+          "skill": "NIST",
+          "weight": 1
+        },
+        {
+          "skill": "Python",
+          "weight": 1
+        },
+        {
+          "skill": "Communication",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Strengthen networking, Linux, operating-system, and security fundamentals.",
+        "Practice log analysis and SIEM workflows in a safe home lab.",
+        "Learn vulnerability assessment, risk rating, and remediation documentation.",
+        "Study incident response, threat modelling, OWASP, and security frameworks.",
+        "Document a defensive lab project with alerts, evidence, and lessons learned."
+      ]
+    },
+    {
+      "id": "bi-analyst",
+      "title": "Business Intelligence Analyst",
+      "summary": "Models business data and builds trusted dashboards that help teams monitor performance and make decisions.",
+      "requirements": [
+        {
+          "skill": "SQL",
+          "weight": 3
+        },
+        {
+          "skill": "Power BI",
+          "weight": 3
+        },
+        {
+          "skill": "Excel",
+          "weight": 3
+        },
+        {
+          "skill": "Tableau",
+          "weight": 2
+        },
+        {
+          "skill": "Data Visualization",
+          "weight": 2
+        },
+        {
+          "skill": "Dashboarding",
+          "weight": 2
+        },
+        {
+          "skill": "Data Warehousing",
+          "weight": 2
+        },
+        {
+          "skill": "ETL",
+          "weight": 2
+        },
+        {
+          "skill": "Statistics",
+          "weight": 1
+        },
+        {
+          "skill": "Python",
+          "weight": 1
+        },
+        {
+          "skill": "Communication",
+          "weight": 1
+        },
+        {
+          "skill": "Stakeholder Management",
+          "weight": 1
+        }
+      ],
+      "learning_roadmap": [
+        "Strengthen SQL and spreadsheet skills for reliable data extraction and cleaning.",
+        "Learn data modelling, star schemas, and basic ETL concepts.",
+        "Build interactive Power BI or Tableau dashboards.",
+        "Practice measures, filters, drill-downs, and dashboard validation.",
+        "Present business findings with clear visual storytelling and recommendations."
+      ]
+    },
+    {
+      "id": "mobile-developer",
+      "title": "Mobile App Developer",
+      "summary": "Builds native or cross-platform mobile applications with responsive interfaces and reliable device integrations.",
+      "requirements": [
+        {"skill": "Kotlin", "weight": 3},
+        {"skill": "Swift", "weight": 3},
+        {"skill": "React Native", "weight": 3},
+        {"skill": "JavaScript", "weight": 2},
+        {"skill": "REST APIs", "weight": 2},
+        {"skill": "Git", "weight": 2},
+        {"skill": "UI/UX", "weight": 2},
+        {"skill": "Responsive Design", "weight": 1},
+        {"skill": "React", "weight": 1},
+        {"skill": "Unit Testing", "weight": 1}
+      ],
+      "learning_roadmap": [
+        "Learn Android with Kotlin or iOS with Swift fundamentals.",
+        "Practice responsive layouts, navigation, state, and device APIs.",
+        "Build apps that consume REST APIs and persist local data.",
+        "Add automated tests, app-store build workflows, and crash monitoring.",
+        "Publish a polished portfolio app with a clear architecture."
+      ]
+    },
+    {
+      "id": "qa-engineer",
+      "title": "Quality Assurance Engineer",
+      "summary": "Prevents defects by designing test strategies, automating checks, and improving software release quality.",
+      "requirements": [
+        {"skill": "Unit Testing", "weight": 3},
+        {"skill": "Selenium", "weight": 3},
+        {"skill": "pytest", "weight": 2},
+        {"skill": "Jest", "weight": 2},
+        {"skill": "Postman", "weight": 2},
+        {"skill": "Git", "weight": 2},
+        {"skill": "Agile", "weight": 2},
+        {"skill": "Debugging", "weight": 2},
+        {"skill": "Communication", "weight": 1},
+        {"skill": "Attention to Detail", "weight": 1}
+      ],
+      "learning_roadmap": [
+        "Learn test planning, black-box testing, and exploratory testing.",
+        "Practice API testing with Postman and automated API assertions.",
+        "Build UI automation with Selenium or Playwright.",
+        "Integrate tests into CI/CD and report stable test results.",
+        "Create a quality portfolio covering unit, integration, and end-to-end tests."
+      ]
+    },
+    {
+      "id": "data-engineer",
+      "title": "Data Engineer",
+      "summary": "Builds reliable data pipelines and platforms that make analytical and machine-learning data available at scale.",
+      "requirements": [
+        {"skill": "SQL", "weight": 3},
+        {"skill": "Python", "weight": 3},
+        {"skill": "ETL", "weight": 3},
+        {"skill": "Data Warehousing", "weight": 3},
+        {"skill": "PostgreSQL", "weight": 2},
+        {"skill": "Docker", "weight": 2},
+        {"skill": "Data Modeling", "weight": 2},
+        {"skill": "AWS", "weight": 2},
+        {"skill": "Snowflake", "weight": 1},
+        {"skill": "Git", "weight": 1}
+      ],
+      "learning_roadmap": [
+        "Strengthen SQL, relational modeling, and warehouse optimization.",
+        "Build Python ETL jobs with validation and failure handling.",
+        "Learn batch and streaming pipeline patterns.",
+        "Use Docker and a cloud platform for reproducible deployments.",
+        "Complete an end-to-end pipeline project with documentation and monitoring."
+      ]
+    },
+    {
+      "id": "ui-ux-designer",
+      "title": "UI/UX Designer",
+      "summary": "Creates usable, accessible digital experiences through research, information architecture, prototyping, and visual design.",
+      "requirements": [
+        {"skill": "UI/UX", "weight": 3},
+        {"skill": "Figma", "weight": 3},
+        {"skill": "Wireframing", "weight": 3},
+        {"skill": "Prototyping", "weight": 3},
+        {"skill": "User Research", "weight": 2},
+        {"skill": "Adobe XD", "weight": 2},
+        {"skill": "Web Accessibility", "weight": 2},
+        {"skill": "Design Systems", "weight": 2},
+        {"skill": "Communication", "weight": 1},
+        {"skill": "Presentation Skills", "weight": 1}
+      ],
+      "learning_roadmap": [
+        "Study usability, accessibility, visual hierarchy, and information architecture.",
+        "Practice interviews, personas, user flows, and problem framing.",
+        "Create wireframes and interactive prototypes in Figma.",
+        "Build and document a reusable design system.",
+        "Present a case study that explains research, iterations, and outcomes."
+      ]
+    },
+    {
+      "id": "ai-engineer",
+      "title": "AI Engineer",
+      "summary": "Builds AI-powered applications using models, prompts, retrieval, evaluation, and dependable software engineering.",
+      "requirements": [
+        {"skill": "Python", "weight": 3},
+        {"skill": "Large Language Models", "weight": 3},
+        {"skill": "Generative AI", "weight": 3},
+        {"skill": "Machine Learning", "weight": 2},
+        {"skill": "Natural Language Processing", "weight": 2},
+        {"skill": "PyTorch", "weight": 2},
+        {"skill": "Docker", "weight": 2},
+        {"skill": "REST APIs", "weight": 2},
+        {"skill": "Model Evaluation", "weight": 1},
+        {"skill": "Git", "weight": 1}
+      ],
+      "learning_roadmap": [
+        "Strengthen Python, APIs, and machine-learning fundamentals.",
+        "Learn prompt design, embeddings, vector search, and RAG.",
+        "Evaluate AI responses for quality, safety, grounding, and cost.",
+        "Serve AI features behind secure APIs and monitor usage.",
+        "Build a complete AI application with tests and documented limitations."
+      ]
+    }
+  ]
+}
