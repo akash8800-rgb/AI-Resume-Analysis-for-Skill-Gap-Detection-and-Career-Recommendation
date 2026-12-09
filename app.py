@@ -1,11 +1,9 @@
+# python -m streamlit run app.py
 from __future__ import annotations
 
 import html
 import json
 import re
-import urllib.error
-import urllib.parse
-import urllib.request
 from pathlib import Path
 
 import pandas as pd
@@ -292,22 +290,6 @@ def get_manifest() -> list[dict]:
     if not path.exists():
         return []
     return json.loads(path.read_text(encoding="utf-8"))
-
-
-@st.cache_data(ttl=3600, show_spinner=False)
-def fetch_live_jobs(query: str, limit: int = 12) -> list[dict]:
-    params = urllib.parse.urlencode({"search": query, "limit": limit})
-    url = f"https://remotive.com/api/remote-jobs?{params}"
-    request = urllib.request.Request(
-        url,
-        headers={"User-Agent": "SkillScope-AI/1.0"},
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=12) as response:
-            payload = json.loads(response.read().decode("utf-8"))
-        return payload.get("jobs", [])[:limit]
-    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, json.JSONDecodeError):
-        return []
 
 
 def init_state() -> None:
@@ -1118,57 +1100,6 @@ def render_learning_roadmap(result: AnalysisResult, target_id: str | None, targe
     )
 
 
-def render_live_jobs(result: AnalysisResult, target_id: str | None, target_title: str | None) -> None:
-    focus = result.score_for(target_id) if target_id else result.best_match
-    focus = focus or result.best_match
-    section_head(
-        "Live job openings",
-        "Remote openings matched to the strongest or selected career role.",
-        "Live listings",
-    )
-
-    query = target_title or focus.role.title
-    col1, col2 = st.columns([3, 1])
-    with col1:
-        search_query = st.text_input(
-            "Search live jobs",
-            value=query,
-            key="live_job_query",
-        )
-    with col2:
-        limit = st.selectbox("Results", [6, 12, 20], index=1, key="live_job_limit")
-
-    jobs = fetch_live_jobs(search_query.strip(), int(limit))
-    if not jobs:
-        st.warning("Live listings could not be loaded right now. Check your internet connection and try again.")
-        st.caption("Listings are provided by Remotive and may be remote-only.")
-        return
-
-    st.caption(f"{len(jobs)} current listings found by Remotive")
-    for job in jobs:
-        title = esc(job.get("title", "Untitled role"))
-        company = esc(job.get("company_name", "Unknown company"))
-        location = esc(job.get("candidate_required_location", "Location not specified"))
-        date = esc(str(job.get("publication_date", ""))[:10])
-        url = str(job.get("url", "")).strip()
-        description = re.sub(r"<[^>]+>", " ", str(job.get("description", "")))
-        description = re.sub(r"\s+", " ", description).strip()
-        summary = description[:220] + ("..." if len(description) > 220 else "")
-
-        st.html(
-            f"""
-            <div class="panel" style="margin-bottom:0.75rem">
-                <div class="h3">{title}</div>
-                <p style="margin:0.2rem 0 0.55rem;color:#64748b">
-                    {company} · {location} · Published {date}
-                </p>
-                <p style="margin-bottom:0.65rem">{esc(summary)}</p>
-                {f'<a href="{esc(url)}" target="_blank" rel="noopener noreferrer"><strong>View listing</strong></a>' if url else ""}
-            </div>
-            """
-        )
-
-
 def render_results(result: AnalysisResult, target_id: str | None, target_title: str | None) -> None:
     dictionary, _ = get_resources()
     best = result.best_match
@@ -1218,8 +1149,8 @@ def render_results(result: AnalysisResult, target_id: str | None, target_title: 
     if result.warnings:
         st.warning(" ".join(result.warnings))
 
-    overview_tab, gaps_tab, profile_tab, roadmap_tab, live_jobs_tab, export_tab = st.tabs(
-        ["Overview", "Skill gaps", "Skill profile", "Career roadmap", "Live jobs", "Export"]
+    overview_tab, gaps_tab, profile_tab, roadmap_tab, export_tab = st.tabs(
+        ["Overview", "Skill gaps", "Skill profile", "Career roadmap", "Export"]
     )
     with overview_tab:
         render_overview(result, target_id)
@@ -1229,8 +1160,6 @@ def render_results(result: AnalysisResult, target_id: str | None, target_title: 
         render_profile(result, dictionary)
     with roadmap_tab:
         render_learning_roadmap(result, target_id, target_title)
-    with live_jobs_tab:
-        render_live_jobs(result, target_id, target_title)
     with export_tab:
         render_export(result, target_id, target_title)
 
